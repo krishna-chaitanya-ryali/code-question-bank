@@ -1,6 +1,5 @@
-Here is the refined, carefully framed message that clearly explains your exact setup across Ideation, POC, and Production, while asking about reusing the existing onboarded service account since both use cases share the same EIM ID:
-"Hi Suhas, quick question regarding DSP onboarding and service account setup for our backend API testing.
-To give a quick context across our environments (Ideation, POC, and Production):
- * In Ideation, both use cases tested completely fine using our single service account.
- * In POC, we know separate DSP onboardings are required for each use case. However, since both use cases share the exact same EIM ID, can we reuse the service account that is already onboarded for the first use case to test the second use case in POC? Or do we still need to initiate a new DSP onboarding request specifically to register the second use case ID against that same service account/EIM?
-Just wanted to confirm the expected process before moving forward. Thanks!"
+As discussed, we are referring to the existing DSP onboarding CIBDSP-3438 for the non-production environment, where the existing service account is being used for development and testing activities.
+
+For the production environment, we require a separate DSP onboarding and a dedicated production service account for this application, while retaining the same EIM ID.
+
+This separation is required to maintain distinct non-production and production authentication configurations and ensure appropriate environment-level access and security controls.
