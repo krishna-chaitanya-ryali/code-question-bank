@@ -1,5 +1,14 @@
-As discussed, we are referring to the existing DSP onboarding CIBDSP-3438 for the non-production environment, where the existing service account is being used for development and testing activities.
+Hi Mannie,
 
-For the production environment, we require a separate DSP onboarding and a dedicated production service account for this application, while retaining the same EIM ID.
+As discussed earlier, we would like to share a few updates to the existing DSS request (RITM45592595 – EIM ID: 12627268).
 
-This separation is required to maintain distinct non-production and production authentication configurations and ensure appropriate environment-level access and security controls.
+We have added a few additional users to the IT Users Tracker and attached the updated tracker for your review.
+
+We are also sharing the updated Data Dictionary. A few items in the Data Dictionary are still being validated, and we will provide the necessary confirmations once available.
+
+Could you please review the updated documents and help us incorporate the additional user details and other relevant updates into the existing ServiceNow request, as discussed?
+
+Please let us know if any further information or clarification is required from our side.
+
+Thanks,
+Krishna
