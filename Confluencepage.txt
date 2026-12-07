@@ -1,14 +1,3 @@
-Hi Mannie,
+For WS5, we have started UAT testing, resolved the initial issues, and Shiva has also been able to set up and run the code locally on his laptop. The required model subscriptions (GPT-5.4, Gemini 2.5, etc.) are already in place, and the corresponding code is ready.
 
-As discussed earlier, we would like to share a few updates to the existing DSS request (RITM45592595 – EIM ID: 12627268).
-
-We have added a few additional users to the IT Users Tracker and attached the updated tracker for your review.
-
-We are also sharing the updated Data Dictionary. A few items in the Data Dictionary are still being validated, and we will provide the necessary confirmations once available.
-
-Could you please review the updated documents and help us incorporate the additional user details and other relevant updates into the existing ServiceNow request, as discussed?
-
-Please let us know if any further information or clarification is required from our side.
-
-Thanks,
-Krishna
+For WS4, once the team is ready, we can share the model subscription details and the existing implementation approach to help them get started.
